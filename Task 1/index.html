@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 1 - Calculator</title>
+</head>
+<link rel="stylesheet" href="style.css">
+</body>
+</html>
+
+  <main class="desk">
+
+    <section class="machine">
+      <header class="machine__brand">
+        <span class="machine__brand-name">CODEALPHA&nbsp;</span>
+        <span class="machine__brand-tag">Calculator</span>
+      </header>
+
+      <div class="screen">
+        <p class="screen__history" id="screenHistory">&nbsp;</p>
+        <p class="screen__display" id="screenDisplay">0</p>
+      </div>
+
+      <div class="keypad">
+        <button class="key key--func" data-action="clear">AC</button>
+        <button class="key key--func" data-action="sign">±</button>
+        <button class="key key--func" data-action="percent">%</button>
+        <button class="key key--op" data-action="operator" data-op="÷">÷</button>
+
+        <button class="key key--num" data-digit="7">7</button>
+        <button class="key key--num" data-digit="8">8</button>
+        <button class="key key--num" data-digit="9">9</button>
+        <button class="key key--op" data-action="operator" data-op="×">×</button>
+
+        <button class="key key--num" data-digit="4">4</button>
+        <button class="key key--num" data-digit="5">5</button>
+        <button class="key key--num" data-digit="6">6</button>
+        <button class="key key--op" data-action="operator" data-op="−">−</button>
+
+        <button class="key key--num" data-digit="1">1</button>
+        <button class="key key--num" data-digit="2">2</button>
+        <button class="key key--num" data-digit="3">3</button>
+        <button class="key key--op" data-action="operator" data-op="+">+</button>
+
+        <button class="key key--num key--zero" data-digit="0">0</button>
+        <button class="key key--num" data-action="decimal">.</button>
+        <button class="key key--equals" data-action="equals">=</button>
+      </div>
+    </section>
+
+    <aside class="tape" aria-label="Calculation history">
+      <div class="tape__perf" aria-hidden="true"></div>
+      <div class="tape__header">
+        <span>history</span>
+        <button class="tape__clear" id="tapeClear" aria-label="Clear tape">clear</button>
+      </div>
+      <ol class="tape__list" id="tapeList"></ol>
+    </aside>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
